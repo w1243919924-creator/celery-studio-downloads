@@ -116,13 +116,13 @@ footer span { user-select:all }
   <section class="primary" id="customer-updates" aria-labelledby="main-title">
     <div class="main-row" id="update-installed">
       <div>
-        <h2 class="title" id="main-title">KA 完整安装包 <span>3.4.6 · R24.1</span></h2>
-        <p>新装或升级 KA 都用这个包。安装后选择卡密或账号登录。升级前请等任务结束，退出制作台，再安装到原目录。</p>
+        <h2 class="title" id="main-title">KA 完整安装包 <span>3.4.6 · R25</span></h2>
+        <p>新电脑只需安装一次。账号和卡密都直接进入 KA，无需再下载其他客户端。已包含流光 V5 修复。</p>
         <p class="meta"><span><time datetime="2026-12-17">2026-12-17</time> 发布</span><span>安装盘预留 3 GB</span><span>授权需联网</span></p>
       </div>
       <div class="action">
-        <a class="button download" href="https://github.com/w1243919924-creator/celery-studio-downloads/releases/download/ka-r24-20261217/Celery-Studio-KA-3.4.6-R24.1-Setup.exe" aria-describedby="setup-size"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>下载 KA 完整安装包</a>
-        <small id="setup-size">EXE · 795 MB · 安装后显示 R24</small>
+        <a class="button download" href="https://github.com/w1243919924-creator/celery-studio-downloads/releases/download/ka-r25-20261217/Celery-Studio-KA-3.4.6-R25-Setup.exe" aria-describedby="setup-size"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>下载 KA 完整安装包</a>
+        <small id="setup-size">EXE · 799 MB · 适合新装或覆盖升级</small>
       </div>
     </div>
     <dl class="account" id="login-choice" aria-label="安装后选择一种方式登录">
@@ -132,42 +132,30 @@ footer span { user-select:all }
       </div>
       <div id="accounts">
         <dt><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4"/><path d="M4.5 21v-1.5a6 6 0 0 1 6-6h3a6 6 0 0 1 6 6V21"/></svg>账号登录</dt>
-        <dd>用子账号和密码登录。首次按提示安装账号客户端，提交申请后等待管理员审批。</dd>
+        <dd>输入子账号和密码。首次在 KA 登录需管理员审批。原独立账号版用户也要重新申请，获批后原安装授权会被替换。</dd>
       </div>
     </dl>
   </section>
   <section class="support" aria-labelledby="support-title">
-    <h2 id="support-title">遇到问题时再下载</h2>
-    <article class="tool">
-      <div>
-        <h3 class="row-title"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 6a6 6 0 0 1-7.6 7.6L6.7 20.3a2.1 2.1 0 0 1-3-3l6.7-6.7A6 6 0 0 1 18 3l-4 4 3 3z"/></svg>卡密版提示 V5-IO 32 或 V5-IO 5</h3>
-        <p>适用于已装流光 V5 的 KA R20 至 R24.1。等任务结束，退出制作台并关闭登录窗口，解压后运行修复程序。</p>
-      </div>
-      <div class="action">
-        <a class="button" href="https://github.com/w1243919924-creator/celery-studio-downloads/releases/download/ka-r24-20261217/Celery-Studio-KA-3.4.6-R24.2-V5-Fix.zip" aria-describedby="fix-size">下载 R24.2 流光修复包</a>
-        <small id="fix-size">ZIP · 849 KB</small>
-      </div>
-    </article>
+    <h2 id="support-title">已安装 KA，想升级到 R25</h2>
     <article class="tool" id="account-login-update">
       <div>
-        <h3 class="row-title"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8m-4 0v-4"/></svg>账号客户端未能自动下载</h3>
-        <p>先安装账号完整版 3.5.0，再从 KA 选择「账号登录」。已装过的电脑可直接点「定位已安装的客户端」。</p>
+        <h3 class="row-title"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 6a6 6 0 0 1-7.6 7.6L6.7 20.3a2.1 2.1 0 0 1-3-3l6.7-6.7A6 6 0 0 1 18 3l-4 4 3 3z"/></svg>已装 R24.1 或 R24.2，只需下载补丁</h3>
+        <p>看到「选择客户端」时，先点「返回」。等任务结束，退出 KA 并关闭登录窗口，双击补丁确认安装目录。若版本不匹配，用上方完整包覆盖原目录。</p>
       </div>
       <div class="action">
-        <a class="button" href="https://github.com/w1243919924-creator/celery-studio-downloads/releases/download/ka-inplace-20261204/Celery-Studio-Account-3.5.0-InPlace-Setup.exe" aria-describedby="account-size">下载账号客户端</a>
-        <small id="account-size">EXE · 1.83 GB</small>
+        <a class="button" href="https://github.com/w1243919924-creator/celery-studio-downloads/releases/download/ka-r25-20261217/Celery-Studio-KA-R24-to-R25.exe" aria-describedby="fix-size">下载 R25 升级补丁</a>
+        <small id="fix-size">EXE · 25.8 MB · 无需卸载</small>
       </div>
     </article>
   </section>
   <details class="checks">
     <summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg>查看文件校验值（SHA-256）</summary>
     <dl>
-      <dt>KA 完整安装包 R24.1</dt>
-      <dd><code>edf50d22b7f0f4c969e7db92e0e074f8a13bb25662806cedfab99f761e729b56</code></dd>
-      <dt>流光修复包 R24.2</dt>
-      <dd><code>9990743ee64920927e7dca2fed5d17f565d546db93b5c88b1c708df7d1f62351</code></dd>
-      <dt>账号客户端 3.5.0</dt>
-      <dd><code>e3dbc4555425c681a6681914e452813859d52264d8628456a923a80ada9a204e</code></dd>
+      <dt>KA 完整安装包 R25</dt>
+      <dd><code>c31195887753c38406c3714981110ea87100d3c9d651c19e8ebeb47277dc337a</code></dd>
+      <dt>旧版升级补丁 R25</dt>
+      <dd><code>5697bc24471f51c7e22fc4d92c79b7b507de1ea5e603bf244da44f700bcb37b7</code></dd>
     </dl>
   </details>
   <footer>如需开通或续期，请联系管理员。<span>联系方式　wyp200502170113</span></footer>
