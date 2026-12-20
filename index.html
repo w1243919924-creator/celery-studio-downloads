@@ -70,6 +70,7 @@ header { margin-bottom:1.35rem; align-items:baseline }
 .checks { border-bottom:1px solid var(--line) }
 summary { min-height:3.25rem; list-style:none; width:fit-content; color:var(--muted); font-size:.88rem; gap:.5rem }
 summary::-webkit-details-marker { display:none }
+summary:focus-visible { outline-offset:-2px; border-radius:5px }
 summary:hover, details[open] summary { color:var(--accent) }
 summary svg { width:1rem; height:1rem }
 details[open] summary svg { transform:rotate(90deg) }
@@ -116,13 +117,13 @@ footer span { user-select:all }
   <section class="primary" id="customer-updates" aria-labelledby="main-title">
     <div class="main-row" id="update-installed">
       <div>
-        <h2 class="title" id="main-title">KA 完整安装包 <span>3.4.6 · R25</span></h2>
-        <p>新电脑只需安装一次。账号和卡密都直接进入 KA，无需再下载其他客户端。已包含流光 V5 修复。</p>
-        <p class="meta"><span><time datetime="2026-12-17">2026-12-17</time> 发布</span><span>安装盘预留 3 GB</span><span>授权需联网</span></p>
+        <h2 class="title" id="main-title">KA 完整安装包 <span>3.4.6 · R26</span></h2>
+        <p>新电脑只需下载完整包，账号和卡密都能直接进入 KA。已装 R25 或 R25.1 的电脑，请用下方补丁手动升级。</p>
+        <p class="meta"><span><time datetime="2026-12-20">2026-12-20</time> 更新</span><span>构建 2026122026</span><span>授权需联网</span></p>
       </div>
       <div class="action">
-        <a class="button download" href="https://github.com/w1243919924-creator/celery-studio-downloads/releases/download/ka-r25-20261217/Celery-Studio-KA-3.4.6-R25-Setup.exe" aria-describedby="setup-size"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>下载 KA 完整安装包</a>
-        <small id="setup-size">EXE · 799 MB · 适合新装或覆盖升级</small>
+        <a class="button download" href="https://buaichiqincai.pages.dev/download/Celery-Studio-KA-3.4.6-R26-Setup.exe" aria-describedby="setup-size"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>下载 KA 完整安装包</a>
+        <small id="setup-size">EXE · 798.6 MB · 新装或覆盖升级</small>
       </div>
     </div>
     <dl class="account" id="login-choice" aria-label="安装后选择一种方式登录">
@@ -137,25 +138,26 @@ footer span { user-select:all }
     </dl>
   </section>
   <section class="support" aria-labelledby="support-title">
-    <h2 id="support-title">已安装 KA，想升级到 R25</h2>
+    <h2 id="support-title">从 R25 或 R25.1 升级</h2>
     <article class="tool" id="account-login-update">
       <div>
-        <h3 class="row-title"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 6a6 6 0 0 1-7.6 7.6L6.7 20.3a2.1 2.1 0 0 1-3-3l6.7-6.7A6 6 0 0 1 18 3l-4 4 3 3z"/></svg>已装 R24.1 或 R24.2，只需下载补丁</h3>
-        <p>看到「选择客户端」时，先点「返回」。等任务结束，退出 KA 并关闭登录窗口，双击补丁确认安装目录。若版本不匹配，用上方完整包覆盖原目录。</p>
+        <h3 class="row-title"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 6a6 6 0 0 1-7.6 7.6L6.7 20.3a2.1 2.1 0 0 1-3-3l6.7-6.7A6 6 0 0 1 18 3l-4 4 3 3z"/></svg>首次请手动安装补丁</h3>
+        <p>等任务结束，退出 KA 并关闭登录窗口，双击补丁确认目录。若提示版本不匹配，用完整包覆盖原目录。升级后可在「设置与更新」里检查更新。</p>
       </div>
       <div class="action">
-        <a class="button" href="https://github.com/w1243919924-creator/celery-studio-downloads/releases/download/ka-r25-20261217/Celery-Studio-KA-R24-to-R25.exe" aria-describedby="fix-size">下载 R25 升级补丁</a>
-        <small id="fix-size">EXE · 25.8 MB · 无需卸载</small>
+        <a class="button" href="https://buaichiqincai.pages.dev/download/Celery-Studio-KA-R25-to-R26.exe" aria-describedby="fix-size">下载 R26 升级补丁</a>
+        <small id="fix-size">EXE · 1.6 MB · 无需卸载</small>
       </div>
     </article>
   </section>
+  <p class="meta">安装包和补丁均未使用 Windows 代码签名。若提示「未知发布者」，请先核对文件校验值。下载中断时，可在浏览器下载列表中点「继续」。</p>
   <details class="checks">
     <summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg>查看文件校验值（SHA-256）</summary>
     <dl>
-      <dt>KA 完整安装包 R25</dt>
-      <dd><code>c31195887753c38406c3714981110ea87100d3c9d651c19e8ebeb47277dc337a</code></dd>
-      <dt>旧版升级补丁 R25</dt>
-      <dd><code>5697bc24471f51c7e22fc4d92c79b7b507de1ea5e603bf244da44f700bcb37b7</code></dd>
+      <dt>KA 完整安装包 R26</dt>
+      <dd><code>4e909b1c0facc8bd1735152e0d372669e4d11433dc11474b3c24240bd8f73aaf</code></dd>
+      <dt>升级补丁 R26</dt>
+      <dd><code>70d261c843cd594a49610d4e11101b7a305fc4471cbe7f0dc0f7fd6129f02b5f</code></dd>
     </dl>
   </details>
   <footer>如需开通或续期，请联系管理员。<span>联系方式　wyp200502170113</span></footer>
